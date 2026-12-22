@@ -1,5 +1,7 @@
 # Omega-LC
 
+**No live demo yet:** this repository holds only the idea, with no application to run. See [what is proven, and what is not](docs/what-is-proven.md).
+
 An early concept for an AI-assisted life coach focused on exercise, nutrition, sleep, and stress management.
 
 ## Project status
